@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DatmLib LMS
 
 DatmLib LMS is a full-stack Library Management System with a React + Vite frontend and a Java Spring Boot REST API backend. It supports student registration, student login, JWT authentication, protected dashboard routing, dark/light mode, and polished placeholders for book search, requests, issued books, due dates, and fines.
@@ -181,3 +182,6 @@ Protected routes:
 3. Start the backend with `.\mvnw.cmd spring-boot:run`.
 4. Start the frontend with `npm run dev`.
 5. Open `http://localhost:5173`
+=======
+# DATM-LMS
+>>>>>>> 960aa381553fc42f8e5e5aaafc604ea3cdeffeec
