@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+
+# React
+.vite/
+
+# Java
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
